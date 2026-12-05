@@ -14,6 +14,20 @@ Modelar o fluxo financeiro e operacional de compras B2B: consulta de catálogo c
 - **Documentação Interativa:** Swagger UI / OpenAPI 3.0 (`swagger-ui-express`)
 - **Testes Automatizados:** Node.js Test Runner (`node:test` + `node:assert/strict`)
 
+## Utilização de Inteligência Artificial
+
+- **Ferramentas utilizadas:** **Google NotebookLM** (para estruturação visual e mapeamento de processos antes da inicialização do código) e **Gemini (Google)** (como mentor técnico durante toda a execução).
+- **Etapas e papel da IA como mentora:**
+  1. **Pré-projeto e Planejamento (NotebookLM & Gemini):** Mapeamento do fluxo processual em 6 etapas (*Setup e Planejamento*, *Core e Persistência*, *Integração de Pagamento*, *Segurança e Swagger*, *Diferenciais Opcionais* e *Documentação e Envio*), definição de estratégia focada em MVP funcional e escolha da stack Node.js para ganho de velocidade sem superengenharia[cite: 2].
+  2. **Arquitetura e Modelagem:** Apoio na organização modular em camadas, modelagem relacional no PostgreSQL (Supabase) com integridade transacional e definição dos estados de pedido e pagamento.
+  3. **Implementação e Mitigação de Riscos:** Revisão contínua das validações com Zod, tratamento de erros de integração com o gateway Juntos Se Faz, implementação de idempotência na conciliação via webhook e configuração da especificação OpenAPI/Swagger, reduzindo riscos de falha humana e acelerando a programação.
+  4. **Testes e Documentação:** Estruturação da suíte automatizada (`node:test`) e revisão da documentação técnica.
+- **Revisão e validação:** Todo o código sugerido foi analisado, adaptado às regras de negócio e validado por meio de testes automatizados (`npm test`, 6/6 passando) e testes manuais via Swagger UI com persistência real no Supabase.
+
+### Mapeamento Inicial do Processo (NotebookLM)
+
+![Mapeamento de Processos no NotebookLM](docs/notebooklm-mindmap.jpg)
+
 ### Estrutura de Pastas
 
 ```text
