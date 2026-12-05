@@ -1,0 +1,20 @@
+{
+  "name": "gtm-b2b-billing-api",
+  "version": "1.0.0",
+  "description": "API B2B de pedidos, cobranca e conciliacao de pagamentos com Juntos Se Faz",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.23.1",
+    "swagger-ui-express": "^5.0.1",
+    "uuid": "^14.0.3",
+    "zod": "^3.24.1"
+  }
+}
