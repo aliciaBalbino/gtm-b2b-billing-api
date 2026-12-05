@@ -26,7 +26,7 @@ Modelar o fluxo financeiro e operacional de compras B2B: consulta de catálogo c
 
 ### Mapeamento Inicial do Processo (NotebookLM)
 
-![Mapeamento de Processos no NotebookLM](docs/notebooklm-mindmap.jpg)
+![Mapeamento de Processos no NotebookLM](docs/notebooklm-mindmap.png)
 
 ### Estrutura de Pastas
 
